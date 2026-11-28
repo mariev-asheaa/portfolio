@@ -5,7 +5,7 @@ import { projects, type Project } from './projects'
 
 const email = 'marievaheaa170@gmail.com'
 const github = 'https://github.com/mariev-asheaa'
-const linkedin = 'https://www.linkedin.com/in/mariev-a-nageeb-85220b2b3'
+const linkedin = 'https://www.linkedin.com/in/mariev-asheaa-85220b2b3'
 
 const skills = [
   { title: 'Mobile development', icon: Smartphone, items: ['Flutter', 'Dart', 'Responsive UI', 'Cross-platform development'] },
